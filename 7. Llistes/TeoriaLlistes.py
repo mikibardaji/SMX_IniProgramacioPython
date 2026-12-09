@@ -47,5 +47,31 @@ print("Borrada laura", amics)
 amics.pop(2)
 print("Borrada la posició 2", amics)
 # borrar tota la llista
-del amics
+#del amics
+#print(amics)
+# Ordenar una llista
+amics.sort()
 print(amics)
+amics.sort(reverse=True)
+print(amics)
+# bucles per les llistes
+print("Loop amb for ")
+amicsAmbL = 0
+for friend in amics:
+    if ("l" in friend):
+        amicsAmbL +=1
+    print(friend)
+print(f"Tens {amicsAmbL} amics que tenen la lletra l al seu nom")
+# bucle amb posicio  (per saber a quina posició es troba)
+diners = [30,40,100,35,200,500]
+for i in range(len(amics)):
+    print(f"A la posicio {i} tens a {amics[i]}")
+    if i == 2:
+        print(f"El amic {amics[i]} te {diners[i]} euros ")
+
+# while
+print("while")
+i = 0
+while i < len(amics):
+    print(amics[i])
+    i += 1

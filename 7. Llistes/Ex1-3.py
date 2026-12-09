@@ -26,3 +26,42 @@ assignatures.pop(2)
 assignatures.insert(2,"Programacio")
 print(assignatures)
 assignatures[2] = "Programació"
+
+"""
+Convidats a la festa: Crea una llista buida anomenada convidats. 
+Demana 3 noms a l'usuari amb input() i afegeix-los a la llista un per un amb .append(). 
+Al final, mostra la llista completa. Un cop feta la llista, et truquen que el teu millor amic Jason Duval, 
+vol venir a la festa i has de fer lloc, canvia’l automàticament, pel segon convidat de la llista.
+"""
+convidats = []
+amigo = input("Introduce nombre de amigo? ")
+convidats.append(amigo)
+amigo = input("Introduce segundo nombre de amigo) ")
+convidats.append(amigo)
+amigo = input("Introduce tercer nombre de amigo? ")
+convidats.append(amigo)
+print(convidats)
+convidats[1] = "Jason Duval"
+print("Con jason la lista es " , convidats)
+"""
+Cua del súper: Tens la llista cua = ["Anna", "Marc", "Laia", "Pau"]. 
+L'Anna ja ha pagat (elimina-la amb .pop(0)), arriba en "Jordi" al final de la cua, 
+i la "Laia" marxa perquè s'ha deixat la cartera (elimina-la amb .remove()). 
+Mostra com queda la cua.
+"""
+cua = ["Anna", "Marc", "Laia", "Pau"]
+print(cua)
+cua.pop(0)
+print("Ana ha pagado.. ", cua)
+#cua.insert(3,"Jordi")
+cua.append("Jordi")
+print("Jordi se pone a la cola.. ", cua)
+cua.remove("Laia")
+print("Laia  se ha ido de la cola.. ", cua)
+"""
+El colat: A partir de la llista podis = ["Or", "Bronze"], 
+utilitza .insert() per col·locar "Plata" a la posició correcta.
+"""
+podis = ["Or", "Bronze"]
+podis.insert(1,"Plata")
+print(podis)
