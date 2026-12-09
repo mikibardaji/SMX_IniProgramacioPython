@@ -25,4 +25,8 @@ MonedaPlata = CanviarAplata(monedaOr)
 print (f"Tienes {MonedaPlata} monedas de plata")
 PrecioCarta = int(input("Cuanto vale la carta? "))
 Resultado = potComprar(PrecioCarta,MonedaPlata)
+if (Resultado==true):
+ print(f"Tienes suficiente dinero para comprar la carta que valia {PrecioCarta} ")
+else:
+ print(f"No puedes comprar la carta porque solo tienes {MonedaPlata} monedas de plata")
 print(Resultado)
