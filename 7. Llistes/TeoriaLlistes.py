@@ -38,7 +38,7 @@ amics.insert(3,"Daniel Herraiz")
 print(amics)
 #Concatenar llistes extend
 amics2 = ["pepe","Maria"]
-amics.extend(amics2)
+amics.extend(amics2) # amics3 = amics + amics2
 print(amics2)
 #borrar remove
 amics.remove("Laura Montesinos") # borra la primera ocurrencia
@@ -59,7 +59,7 @@ print("Loop amb for ")
 amicsAmbL = 0
 for friend in amics:
     if ("l" in friend):
-        amicsAmbL +=1
+        amicsAmbL +=1 #variable contadora amics amb L
     print(friend)
 print(f"Tens {amicsAmbL} amics que tenen la lletra l al seu nom")
 # bucle amb posicio  (per saber a quina posició es troba)
