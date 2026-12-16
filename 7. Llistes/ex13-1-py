@@ -1,0 +1,13 @@
+'''
+Crea una llista anomenada maquinari amb els elements: ['Monitor', 'Teclat', 'Ratolí', 'Torre', 'Impressora']. Fes les accions
+següents pas a pas i imprimeix el resultat de cadascuna:  b) Substitueix 'Ratolí' per 'Ratolí òptic'. c) Mostra quants elements té la llista.
+'''
+llista = ['Monitor', 'Teclat', 'Ratolí', 'Torre', 'Impressora']
+# a) Mostra el primer i l'últim element fent servir índexs negatius per a l'últim.
+print(llista[0])
+print(llista[-1])
+# b) Substitueix 'Ratolí' per 'Ratolí òptic'.
+llista[2] = "Ratolí òptic"
+print(llista)
+# c) Mostra quants elements té la llista.
+print(len(llista))
